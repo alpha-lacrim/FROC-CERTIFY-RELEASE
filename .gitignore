@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env*
+*.key
+*.pem
+*.pt
+*.pth
+*.dcm
+*.zip
+data/
+runs/
+outputs/
+audit/
+private/

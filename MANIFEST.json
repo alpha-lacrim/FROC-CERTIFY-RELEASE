@@ -1,0 +1,16 @@
+{
+  "algorithm": "SHA-256",
+  "files": {
+    ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+    ".gitignore": "ae2eb14e4b220ed9f1701b03126caca94ed55ebf978bd3914956a73d64141be3",
+    "CHANGELOG.md": "c1ed450e0b92557117a53427fe3abc82cbdf70530db3b6a4471cc1e2383c7d34",
+    "CITATION.cff": "a15b4c2c834f65941ae852b8eb3649230cdf79e62cd0c56f74a69f7205de04b3",
+    "LICENSE": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+    "README.md": "f1f382af3b48e4d3fdb9029380ea20e022fb0b755e914a645af8963539ddfb60",
+    "tests/test_counts.py": "e87e189dcddaa63679d70a50299dcf435942205eb409c2df60644b350db490df",
+    "verify.py": "ce5afcda2caddbb274f1c327ce8553af4a6ea12e87e3d293494e633793678135"
+  },
+  "profile": "A",
+  "snapshot": "FROC-Certify-A-b7c4d071e94dc3d6",
+  "status": "unpublished review draft"
+}
