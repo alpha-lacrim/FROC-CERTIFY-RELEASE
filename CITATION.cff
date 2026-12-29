@@ -1,7 +1,19 @@
 cff-version: 1.2.0
-message: "Identify the software by its title and snapshot identifier. Confirm attribution with the authors before citing this draft."
 title: FROC-Certify
+message: Cite the software with its Git revision. The related manuscript is unpublished.
 type: software
 authors:
-  - name: FROC-Certify contributors
+- name: FROC-Certify contributors
 license: AGPL-3.0-only
+repository-code: https://github.com/alpha-lacrim/FROC-CERTIFY-RELEASE
+abstract: Research software for fixed-output threshold repairability and shared-annotation
+  FROC sensitivity.
+references:
+- type: unpublished
+  title: Threshold Repairability and Shared-Annotation FROC Certificates for Cross-Dataset
+    Lung-Opacity Detection
+  authors:
+  - given-names: Pouyan
+    family-names: Delivandani
+  - given-names: Mohammad Amin
+    family-names: Hajialirezaei

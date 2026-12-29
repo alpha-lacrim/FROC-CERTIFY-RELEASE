@@ -1,0 +1,18 @@
+# Core numerical and detector dependencies. Keep every active requirement exact.
+numpy==2.4.4
+torch==2.6.0
+torchvision==0.21.0
+pycocotools==2.0.11
+albumentations==2.0.8
+scipy==1.17.1
+pytest==9.1.1
+ruff==0.16.0
+Pillow==12.3.0
+matplotlib==3.11.1
+pandas==3.0.3
+seaborn==0.13.2
+PyYAML==6.0.3
+pydantic==2.13.4
+pydicom==3.0.2
+kaggle==2.2.3
+ultralytics==8.4.110

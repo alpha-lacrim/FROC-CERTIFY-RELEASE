@@ -1,0 +1,7 @@
+analysis_id: posthoc_cutoff_run_sensitivity_v1
+protocol: configs/vindr_external_v1.yaml
+inventory: results/publication_artifact_manifest.json
+cutoff_runs: results/threshold_repairability_v2/per_run.csv
+support_runs: results/froc_support_sensitivity_v1/per_run.csv
+support_arm: expanded
+public_output: results/run_sensitivity_v1

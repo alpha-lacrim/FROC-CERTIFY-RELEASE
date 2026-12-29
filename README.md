@@ -1,22 +1,40 @@
 # FROC-Certify
 
-Unpublished research software · Local review draft · No formal journal peer review
+**Threshold Repairability and Shared-Annotation FROC Certificates for Cross-Dataset Lung-Opacity Detection**
 
-A free-response receiver operating characteristic (FROC) curve relates the fraction of reference objects found to the number of false positives per image. This small teaching example checks the arithmetic at a single operating point using invented counts. It contains no observations from a study.
+Research software accompanying the unpublished manuscript by **Pouyan Delivandani** and **Mohammad Amin Hajialirezaei**. The study has not undergone journal peer review or clinical validation.
 
-## Try it with Python 3.11
+When external sensitivity collapses, which missed findings could a lower cutoff recover? And if a reference finding is omitted, how does evaluating both pipelines against the same change alter their comparison?
 
-From this directory, using only the standard library, run
+We use a fixed set of retained detections. Budgeted recall, the gain from relaxing the budget, the loss from greedy assignment, and the fraction without one-to-one geometric coverage sum to one. The second analysis bounds changes to the complete-score FROC endpoint and enumerates shared deletions. Two detectors can have identical curves and still depend on different reference objects.
+
+![Shared and independent deletion ranges in percentage points](figures/deletion.png)
+
+At 0.25 false positives per image, mean cutoff ceilings fell from 36.6% to 8.6% for Faster R-CNN and from 26.6% to 3.4% for YOLO11s. With the same two external references omitted, the difference ranged from 3.66 to 5.81 percentage points. The ranges above use common subsets (All), separate subsets per pipeline (Detector), or separate subsets per model run (Run). The dashed line marks the unedited contrast. Four of five marginal external contrast intervals included zero. The annotation ranges describe hypothetical changes, with no error probability attached.
+
+Across ten external settings, enumerating common omissions reduced the width of the analytical difference bounds by 30–50% (median 42.2%). In the internal cohort, eight of ten ranges narrowed (median reduction across all ten, 9.8%). These are retrospective comparisons on fixed outputs. See [the full grid](figures/tightness.csv) and [the deletion-only comparison](docs/SUPPLEMENTARY.md#additional-retrospective-check-of-tightness).
+
+## Start with the CPU checks
+
+Use Python 3.11, uv and Git on Windows or Linux. Run from the project root. Installation needs access to dependency indexes or a populated cache. The test fixture initializes a temporary Git repository even from a ZIP.
 
 ```sh
-python -I -B verify.py
-python -B -m unittest discover -s tests -p test_counts.py
+uv lock --check
+uv sync --locked --extra cpu --group dev
+uv run --locked --extra cpu python -m scripts.verify_release
+uv run --locked --extra cpu python -m pytest -q tests/test_threshold_repairability.py tests/test_threshold_repairability_v2.py tests/test_froc_annotation.py tests/test_shared_annotation_worked_examples.py
+uv run --locked --extra cpu python -m scripts.audit_aggregates
+uv run --locked --extra cpu python -m pytest -q
 ```
 
-The first command checks the listed files against `MANIFEST.json` and prints an example. Finding three of four objects gives recall 0.75. Two false positives across eight images give 0.25 false positives per image. The second command checks the calculation, including a sample without reference objects. Compare the manifest against an independently trusted copy before relying on its digests.
+The tests use the actual matching, assignment, transport and deletion code on synthetic inputs. Read the [worked examples](docs/MATHEMATICAL_VERIFICATION.md) and [proofs](docs/FROC_ANNOTATION_METHOD_V1.md). Rebuild displays with `uv run --locked --extra cpu python -m scripts.audit_aggregates --figures ../rebuilt`. Numerical agreement with a table does not verify how a model predicted an individual case.
 
-## Scope and use
+## Navigate the evidence
 
-These checks establish file consistency and arithmetic only. They provide no evidence about detector performance. Rechecking study measurements would require authorized predictions, annotations and evaluation settings. Repeating training or inference would also require authorized images and the relevant training environment or checkpoints. This example supplies none of those inputs, model weights or clinical validation. Use it for research and education only. Do not use it to make decisions about patient care.
+- `src/data` prepares authorized inputs and `src/models` contains training pipelines. `configs` holds protocols and per-seed settings. `src/stats` implements the analyses. `scripts` contains runners and verification tools.
+- [Evidence and reproduction levels](docs/REPRODUCTION_MAP.md) explain aggregate checks, restricted replay and retraining. [Supplement](docs/SUPPLEMENTARY.md) indexes S1–S14. [Checkpoint digests](results/checkpoint_release_manifest.json) identify unavailable weights. The manifest inventories released bytes.
+- No radiographs, image-level predictions, split identities, bootstrap draws or model weights are distributed. Use [RSNA](https://www.rsna.org/artificial-intelligence/ai-image-challenge/rsna-pneumonia-detection-challenge-2018) and [VinDr-CXR](https://physionet.org/content/vindr-cxr/1.0.0/) only under the applicable agreements. Do not commit generated data.
 
-The example runs directly from source. There is no package installation or automated workflow. Software terms appear in [LICENSE](LICENSE) under AGPL-3.0-only. See [citation metadata](CITATION.cff) for the software title and [change history](CHANGELOG.md) for scope. Use the snapshot identifier in `MANIFEST.json` to distinguish drafts. No article citation or persistent identifier has been assigned here.
+The external study used 84 positive images and 95 target boxes. Patient linkage was unavailable externally. Labels, acquisition and training recipes differ. This retrospective analysis neither isolates the cause of the loss nor demonstrates a clinical benefit. Candidate floors and caps bound every conclusion. Do not use this software for patient care.
+
+See [CITATION.cff](CITATION.cff) for software citation and [notices](NOTICES.md) for attribution. Project software retains [AGPL-3.0-only](LICENSE). No dataset rights or permission to redistribute third-party weights accompany it.

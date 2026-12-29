@@ -1,0 +1,53 @@
+{
+  "input_counts": {
+    "annotation_exam_ids": 26684,
+    "valid_boxes": 9555
+  },
+  "subsample": {
+    "selected_images": 5000,
+    "selected_groups": 2136
+  },
+  "splits": {
+    "test": {
+      "boxes": 268,
+      "groups": 323,
+      "images": 750,
+      "negative_images": 581,
+      "positive_images": 169,
+      "strata": {
+        "Lung Opacity": 169,
+        "No Lung Opacity / Not Normal": 331,
+        "Normal": 250
+      }
+    },
+    "train": {
+      "boxes": 1267,
+      "groups": 1492,
+      "images": 3500,
+      "negative_images": 2702,
+      "positive_images": 798,
+      "strata": {
+        "Lung Opacity": 798,
+        "No Lung Opacity / Not Normal": 1554,
+        "Normal": 1148
+      }
+    },
+    "val": {
+      "boxes": 277,
+      "groups": 321,
+      "images": 750,
+      "negative_images": 581,
+      "positive_images": 169,
+      "strata": {
+        "Lung Opacity": 169,
+        "No Lung Opacity / Not Normal": 331,
+        "Normal": 250
+      }
+    }
+  },
+  "split_group_overlap": {
+    "train__test": 0,
+    "train__val": 0,
+    "val__test": 0
+  }
+}

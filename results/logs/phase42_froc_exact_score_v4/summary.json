@@ -1,0 +1,1701 @@
+{
+  "candidate_floor_assessment": {
+    "by_detector": {
+      "faster_rcnn": {
+        "all_runs_floor_limited_budgets": [],
+        "floor_limited_budgets": [],
+        "limited_runs_by_budget": {
+          "0.125": {
+            "count": 0,
+            "seeds": ""
+          },
+          "0.25": {
+            "count": 0,
+            "seeds": ""
+          },
+          "0.5": {
+            "count": 0,
+            "seeds": ""
+          },
+          "1.0": {
+            "count": 0,
+            "seeds": ""
+          },
+          "2.0": {
+            "count": 0,
+            "seeds": ""
+          }
+        }
+      },
+      "yolo11s": {
+        "all_runs_floor_limited_budgets": [],
+        "floor_limited_budgets": [
+          2.0
+        ],
+        "limited_runs_by_budget": {
+          "0.125": {
+            "count": 0,
+            "seeds": ""
+          },
+          "0.25": {
+            "count": 0,
+            "seeds": ""
+          },
+          "0.5": {
+            "count": 0,
+            "seeds": ""
+          },
+          "1.0": {
+            "count": 0,
+            "seeds": ""
+          },
+          "2.0": {
+            "count": 1,
+            "seeds": "137"
+          }
+        }
+      }
+    },
+    "candidate_score_floor": 1e-05,
+    "criterion": "a run is floor-limited at a budget when its all-retained-candidate FP/image endpoint remains strictly below that budget",
+    "detector_gap_reversal_observed": false,
+    "lower_floor_checkpoint_inference_status": "additional_inference_not_automatically_authorized",
+    "observable_frontier_truncated_by_candidate_floor": true,
+    "performs_checkpoint_inference": false,
+    "proposal_selection_basis": null,
+    "proposed_candidate_score_floor": null
+  },
+  "monotonicity_audit": {
+    "fp_per_image_failures": 0,
+    "runs_checked": 10,
+    "sensitivity_failures": 0,
+    "status": "pass"
+  },
+  "conservative_missing_frontier_bounds": [
+    {
+      "candidate_floor_limited_run_count": 0,
+      "candidate_floor_limited_seeds": "",
+      "conservative_upper_aggregate_sensitivity": 0.27761194029850744,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 0.125,
+      "maximum_possible_increase": 0.0,
+      "observed_aggregate_sensitivity": 0.27761194029850744,
+      "observed_higher_detector": "faster_rcnn",
+      "ordering_can_theoretically_reverse": false
+    },
+    {
+      "candidate_floor_limited_run_count": 0,
+      "candidate_floor_limited_seeds": "",
+      "conservative_upper_aggregate_sensitivity": 0.1798507462686567,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 0.125,
+      "maximum_possible_increase": 0.0,
+      "observed_aggregate_sensitivity": 0.1798507462686567,
+      "observed_higher_detector": "faster_rcnn",
+      "ordering_can_theoretically_reverse": false
+    },
+    {
+      "candidate_floor_limited_run_count": 0,
+      "candidate_floor_limited_seeds": "",
+      "conservative_upper_aggregate_sensitivity": 0.36641791044776123,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 0.25,
+      "maximum_possible_increase": 0.0,
+      "observed_aggregate_sensitivity": 0.36641791044776123,
+      "observed_higher_detector": "faster_rcnn",
+      "ordering_can_theoretically_reverse": false
+    },
+    {
+      "candidate_floor_limited_run_count": 0,
+      "candidate_floor_limited_seeds": "",
+      "conservative_upper_aggregate_sensitivity": 0.2664179104477612,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 0.25,
+      "maximum_possible_increase": 0.0,
+      "observed_aggregate_sensitivity": 0.2664179104477612,
+      "observed_higher_detector": "faster_rcnn",
+      "ordering_can_theoretically_reverse": false
+    },
+    {
+      "candidate_floor_limited_run_count": 0,
+      "candidate_floor_limited_seeds": "",
+      "conservative_upper_aggregate_sensitivity": 0.48582089552238805,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 0.5,
+      "maximum_possible_increase": 0.0,
+      "observed_aggregate_sensitivity": 0.48582089552238805,
+      "observed_higher_detector": "faster_rcnn",
+      "ordering_can_theoretically_reverse": false
+    },
+    {
+      "candidate_floor_limited_run_count": 0,
+      "candidate_floor_limited_seeds": "",
+      "conservative_upper_aggregate_sensitivity": 0.382089552238806,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 0.5,
+      "maximum_possible_increase": 0.0,
+      "observed_aggregate_sensitivity": 0.382089552238806,
+      "observed_higher_detector": "faster_rcnn",
+      "ordering_can_theoretically_reverse": false
+    },
+    {
+      "candidate_floor_limited_run_count": 0,
+      "candidate_floor_limited_seeds": "",
+      "conservative_upper_aggregate_sensitivity": 0.5999999999999999,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 1.0,
+      "maximum_possible_increase": 0.0,
+      "observed_aggregate_sensitivity": 0.5999999999999999,
+      "observed_higher_detector": "faster_rcnn",
+      "ordering_can_theoretically_reverse": false
+    },
+    {
+      "candidate_floor_limited_run_count": 0,
+      "candidate_floor_limited_seeds": "",
+      "conservative_upper_aggregate_sensitivity": 0.5074626865671641,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 1.0,
+      "maximum_possible_increase": 0.0,
+      "observed_aggregate_sensitivity": 0.5074626865671641,
+      "observed_higher_detector": "faster_rcnn",
+      "ordering_can_theoretically_reverse": false
+    },
+    {
+      "candidate_floor_limited_run_count": 0,
+      "candidate_floor_limited_seeds": "",
+      "conservative_upper_aggregate_sensitivity": 0.6977611940298508,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 2.0,
+      "maximum_possible_increase": 0.0,
+      "observed_aggregate_sensitivity": 0.6977611940298508,
+      "observed_higher_detector": "faster_rcnn",
+      "ordering_can_theoretically_reverse": false
+    },
+    {
+      "candidate_floor_limited_run_count": 1,
+      "candidate_floor_limited_seeds": "137",
+      "conservative_upper_aggregate_sensitivity": 0.6962686567164178,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 2.0,
+      "maximum_possible_increase": 0.08731343283582083,
+      "observed_aggregate_sensitivity": 0.608955223880597,
+      "observed_higher_detector": "faster_rcnn",
+      "ordering_can_theoretically_reverse": false
+    }
+  ],
+  "detector_ordering_bounds": [
+    {
+      "fp_per_image_budget": 0.125,
+      "lower_detector_conservative_upper_sensitivity": 0.1798507462686567,
+      "minimum_possible_gap_preserving_observed_order": 0.09776119402985073,
+      "observed_gap": 0.09776119402985073,
+      "observed_higher_detector": "faster_rcnn",
+      "ordering_can_theoretically_reverse": false
+    },
+    {
+      "fp_per_image_budget": 0.25,
+      "lower_detector_conservative_upper_sensitivity": 0.2664179104477612,
+      "minimum_possible_gap_preserving_observed_order": 0.10000000000000003,
+      "observed_gap": 0.10000000000000003,
+      "observed_higher_detector": "faster_rcnn",
+      "ordering_can_theoretically_reverse": false
+    },
+    {
+      "fp_per_image_budget": 0.5,
+      "lower_detector_conservative_upper_sensitivity": 0.382089552238806,
+      "minimum_possible_gap_preserving_observed_order": 0.10373134328358208,
+      "observed_gap": 0.10373134328358208,
+      "observed_higher_detector": "faster_rcnn",
+      "ordering_can_theoretically_reverse": false
+    },
+    {
+      "fp_per_image_budget": 1.0,
+      "lower_detector_conservative_upper_sensitivity": 0.5074626865671641,
+      "minimum_possible_gap_preserving_observed_order": 0.09253731343283578,
+      "observed_gap": 0.09253731343283578,
+      "observed_higher_detector": "faster_rcnn",
+      "ordering_can_theoretically_reverse": false
+    },
+    {
+      "fp_per_image_budget": 2.0,
+      "lower_detector_conservative_upper_sensitivity": 0.6962686567164178,
+      "minimum_possible_gap_preserving_observed_order": 0.0014925373134330178,
+      "observed_gap": 0.08880597014925384,
+      "observed_higher_detector": "faster_rcnn",
+      "ordering_can_theoretically_reverse": false
+    }
+  ],
+  "operating_points": [
+    {
+      "achieved_fp_per_image": 0.11893333333333334,
+      "achieved_fp_per_image_std": 0.0035777087639996615,
+      "candidate_floor_limited_run_count": 0,
+      "candidate_floor_limited_seeds": "",
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 0.125,
+      "seed_count": 5,
+      "selected_at_candidate_floor_count": 0,
+      "selected_threshold_max": 0.8272706270217896,
+      "selected_threshold_mean": 0.7885990023612977,
+      "selected_threshold_min": 0.6968874335289001,
+      "selection_rule": "per run: maximum observed exact-score sensitivity with FP/image <= budget; no interpolation; ties use fewer FP/image then higher threshold",
+      "sensitivity": 0.27761194029850744,
+      "sensitivity_mean_plus_minus_std": "0.277612 +/- 0.0100815",
+      "sensitivity_std": 0.01008153439261664
+    },
+    {
+      "achieved_fp_per_image": 0.2437333333333333,
+      "achieved_fp_per_image_std": 0.004044200236827488,
+      "candidate_floor_limited_run_count": 0,
+      "candidate_floor_limited_seeds": "",
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 0.25,
+      "seed_count": 5,
+      "selected_at_candidate_floor_count": 0,
+      "selected_threshold_max": 0.7392812371253967,
+      "selected_threshold_mean": 0.6718838334083557,
+      "selected_threshold_min": 0.6087976098060608,
+      "selection_rule": "per run: maximum observed exact-score sensitivity with FP/image <= budget; no interpolation; ties use fewer FP/image then higher threshold",
+      "sensitivity": 0.36641791044776123,
+      "sensitivity_mean_plus_minus_std": "0.366418 +/- 0.0272158",
+      "sensitivity_std": 0.027215794819120096
+    },
+    {
+      "achieved_fp_per_image": 0.4826666666666667,
+      "achieved_fp_per_image_std": 0.010583005244258356,
+      "candidate_floor_limited_run_count": 0,
+      "candidate_floor_limited_seeds": "",
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 0.5,
+      "seed_count": 5,
+      "selected_at_candidate_floor_count": 0,
+      "selected_threshold_max": 0.6083322763442993,
+      "selected_threshold_mean": 0.4459514021873474,
+      "selected_threshold_min": 0.25469428300857544,
+      "selection_rule": "per run: maximum observed exact-score sensitivity with FP/image <= budget; no interpolation; ties use fewer FP/image then higher threshold",
+      "sensitivity": 0.48582089552238805,
+      "sensitivity_mean_plus_minus_std": "0.485821 +/- 0.0309274",
+      "sensitivity_std": 0.03092741161955537
+    },
+    {
+      "achieved_fp_per_image": 0.9770666666666667,
+      "achieved_fp_per_image_std": 0.02525250262625247,
+      "candidate_floor_limited_run_count": 0,
+      "candidate_floor_limited_seeds": "",
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 1.0,
+      "seed_count": 5,
+      "selected_at_candidate_floor_count": 0,
+      "selected_threshold_max": 0.4047427177429199,
+      "selected_threshold_mean": 0.21499993801116943,
+      "selected_threshold_min": 0.04716186970472336,
+      "selection_rule": "per run: maximum observed exact-score sensitivity with FP/image <= budget; no interpolation; ties use fewer FP/image then higher threshold",
+      "sensitivity": 0.5999999999999999,
+      "sensitivity_mean_plus_minus_std": "0.6 +/- 0.0208421",
+      "sensitivity_std": 0.020842149319058107
+    },
+    {
+      "achieved_fp_per_image": 1.924,
+      "achieved_fp_per_image_std": 0.07249214516836368,
+      "candidate_floor_limited_run_count": 0,
+      "candidate_floor_limited_seeds": "",
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 2.0,
+      "seed_count": 5,
+      "selected_at_candidate_floor_count": 0,
+      "selected_threshold_max": 0.17974644899368286,
+      "selected_threshold_mean": 0.08273149095475674,
+      "selected_threshold_min": 0.007591942325234413,
+      "selection_rule": "per run: maximum observed exact-score sensitivity with FP/image <= budget; no interpolation; ties use fewer FP/image then higher threshold",
+      "sensitivity": 0.6977611940298508,
+      "sensitivity_mean_plus_minus_std": "0.697761 +/- 0.0193886",
+      "sensitivity_std": 0.019388628442935176
+    },
+    {
+      "achieved_fp_per_image": 0.12160000000000001,
+      "achieved_fp_per_image_std": 0.0033199732261303253,
+      "candidate_floor_limited_run_count": 0,
+      "candidate_floor_limited_seeds": "",
+      "detector": "yolo11s",
+      "fp_per_image_budget": 0.125,
+      "seed_count": 5,
+      "selected_at_candidate_floor_count": 0,
+      "selected_threshold_max": 0.14206071197986603,
+      "selected_threshold_mean": 0.10027378015220165,
+      "selected_threshold_min": 0.009812114760279655,
+      "selection_rule": "per run: maximum observed exact-score sensitivity with FP/image <= budget; no interpolation; ties use fewer FP/image then higher threshold",
+      "sensitivity": 0.1798507462686567,
+      "sensitivity_mean_plus_minus_std": "0.179851 +/- 0.0181652",
+      "sensitivity_std": 0.018165166335280727
+    },
+    {
+      "achieved_fp_per_image": 0.24586666666666668,
+      "achieved_fp_per_image_std": 0.0034769079494414053,
+      "candidate_floor_limited_run_count": 0,
+      "candidate_floor_limited_seeds": "",
+      "detector": "yolo11s",
+      "fp_per_image_budget": 0.25,
+      "seed_count": 5,
+      "selected_at_candidate_floor_count": 0,
+      "selected_threshold_max": 0.04273446649312973,
+      "selected_threshold_mean": 0.02198401913046837,
+      "selected_threshold_min": 0.005392459221184254,
+      "selection_rule": "per run: maximum observed exact-score sensitivity with FP/image <= budget; no interpolation; ties use fewer FP/image then higher threshold",
+      "sensitivity": 0.2664179104477612,
+      "sensitivity_mean_plus_minus_std": "0.266418 +/- 0.0306107",
+      "sensitivity_std": 0.030610663137304015
+    },
+    {
+      "achieved_fp_per_image": 0.49119999999999997,
+      "achieved_fp_per_image_std": 0.008722894524691277,
+      "candidate_floor_limited_run_count": 0,
+      "candidate_floor_limited_seeds": "",
+      "detector": "yolo11s",
+      "fp_per_image_budget": 0.5,
+      "seed_count": 5,
+      "selected_at_candidate_floor_count": 0,
+      "selected_threshold_max": 0.008673361502587795,
+      "selected_threshold_mean": 0.004201561963418499,
+      "selected_threshold_min": 0.0003832346119452268,
+      "selection_rule": "per run: maximum observed exact-score sensitivity with FP/image <= budget; no interpolation; ties use fewer FP/image then higher threshold",
+      "sensitivity": 0.382089552238806,
+      "sensitivity_mean_plus_minus_std": "0.38209 +/- 0.00973015",
+      "sensitivity_std": 0.009730152843586026
+    },
+    {
+      "achieved_fp_per_image": 0.9728000000000001,
+      "achieved_fp_per_image_std": 0.021283274601850564,
+      "candidate_floor_limited_run_count": 0,
+      "candidate_floor_limited_seeds": "",
+      "detector": "yolo11s",
+      "fp_per_image_budget": 1.0,
+      "seed_count": 5,
+      "selected_at_candidate_floor_count": 0,
+      "selected_threshold_max": 0.0015137799782678485,
+      "selected_threshold_mean": 0.0009211678363499232,
+      "selected_threshold_min": 5.390807200456038e-05,
+      "selection_rule": "per run: maximum observed exact-score sensitivity with FP/image <= budget; no interpolation; ties use fewer FP/image then higher threshold",
+      "sensitivity": 0.5074626865671641,
+      "sensitivity_mean_plus_minus_std": "0.507463 +/- 0.0200939",
+      "sensitivity_std": 0.020093898534083967
+    },
+    {
+      "achieved_fp_per_image": 1.927733333333333,
+      "achieved_fp_per_image_std": 0.05361094415633186,
+      "candidate_floor_limited_run_count": 1,
+      "candidate_floor_limited_seeds": "137",
+      "detector": "yolo11s",
+      "fp_per_image_budget": 2.0,
+      "seed_count": 5,
+      "selected_at_candidate_floor_count": 0,
+      "selected_threshold_max": 0.0004731080261990428,
+      "selected_threshold_mean": 0.0002393589831626741,
+      "selected_threshold_min": 1.1652015018626116e-05,
+      "selection_rule": "per run: maximum observed exact-score sensitivity with FP/image <= budget; no interpolation; ties use fewer FP/image then higher threshold",
+      "sensitivity": 0.608955223880597,
+      "sensitivity_mean_plus_minus_std": "0.608955 +/- 0.0307015",
+      "sensitivity_std": 0.03070149616526003
+    }
+  ],
+  "operating_points_per_seed": [
+    {
+      "achieved_fp_per_image": 0.124,
+      "candidate_floor_endpoint_fp_per_image": 99.65333333333334,
+      "candidate_floor_endpoint_sensitivity": 0.9701492537313433,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 0.125,
+      "seed": 17,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.7877680063247681,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.27611940298507465
+    },
+    {
+      "achieved_fp_per_image": 0.24133333333333334,
+      "candidate_floor_endpoint_fp_per_image": 99.65333333333334,
+      "candidate_floor_endpoint_sensitivity": 0.9701492537313433,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 0.25,
+      "seed": 17,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.7392812371253967,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.3358208955223881
+    },
+    {
+      "achieved_fp_per_image": 0.4866666666666667,
+      "candidate_floor_endpoint_fp_per_image": 99.65333333333334,
+      "candidate_floor_endpoint_sensitivity": 0.9701492537313433,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 0.5,
+      "seed": 17,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.6083322763442993,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.44776119402985076
+    },
+    {
+      "achieved_fp_per_image": 0.9706666666666667,
+      "candidate_floor_endpoint_fp_per_image": 99.65333333333334,
+      "candidate_floor_endpoint_sensitivity": 0.9701492537313433,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 1.0,
+      "seed": 17,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.4047427177429199,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.585820895522388
+    },
+    {
+      "achieved_fp_per_image": 1.9786666666666666,
+      "candidate_floor_endpoint_fp_per_image": 99.65333333333334,
+      "candidate_floor_endpoint_sensitivity": 0.9701492537313433,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 2.0,
+      "seed": 17,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.16940587759017944,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.6828358208955224
+    },
+    {
+      "achieved_fp_per_image": 0.12133333333333333,
+      "candidate_floor_endpoint_fp_per_image": 96.97466666666666,
+      "candidate_floor_endpoint_sensitivity": 0.9701492537313433,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 0.125,
+      "seed": 42,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.8255897164344788,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.291044776119403
+    },
+    {
+      "achieved_fp_per_image": 0.244,
+      "candidate_floor_endpoint_fp_per_image": 96.97466666666666,
+      "candidate_floor_endpoint_sensitivity": 0.9701492537313433,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 0.25,
+      "seed": 42,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.7321611642837524,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.373134328358209
+    },
+    {
+      "achieved_fp_per_image": 0.4786666666666667,
+      "candidate_floor_endpoint_fp_per_image": 96.97466666666666,
+      "candidate_floor_endpoint_sensitivity": 0.9701492537313433,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 0.5,
+      "seed": 42,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.47591739892959595,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.5074626865671642
+    },
+    {
+      "achieved_fp_per_image": 0.936,
+      "candidate_floor_endpoint_fp_per_image": 96.97466666666666,
+      "candidate_floor_endpoint_sensitivity": 0.9701492537313433,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 1.0,
+      "seed": 42,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.16687896847724915,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.6082089552238806
+    },
+    {
+      "achieved_fp_per_image": 1.9853333333333334,
+      "candidate_floor_endpoint_fp_per_image": 96.97466666666666,
+      "candidate_floor_endpoint_sensitivity": 0.9701492537313433,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 2.0,
+      "seed": 42,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.032466817647218704,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.7089552238805971
+    },
+    {
+      "achieved_fp_per_image": 0.116,
+      "candidate_floor_endpoint_fp_per_image": 99.64933333333333,
+      "candidate_floor_endpoint_sensitivity": 0.9813432835820896,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 0.125,
+      "seed": 137,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.6968874335289001,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.2835820895522388
+    },
+    {
+      "achieved_fp_per_image": 0.23866666666666667,
+      "candidate_floor_endpoint_fp_per_image": 99.64933333333333,
+      "candidate_floor_endpoint_sensitivity": 0.9813432835820896,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 0.25,
+      "seed": 137,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.642684817314148,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.376865671641791
+    },
+    {
+      "achieved_fp_per_image": 0.4866666666666667,
+      "candidate_floor_endpoint_fp_per_image": 99.64933333333333,
+      "candidate_floor_endpoint_sensitivity": 0.9813432835820896,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 0.5,
+      "seed": 137,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.5467002987861633,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.4962686567164179
+    },
+    {
+      "achieved_fp_per_image": 0.9866666666666667,
+      "candidate_floor_endpoint_fp_per_image": 99.64933333333333,
+      "candidate_floor_endpoint_sensitivity": 0.9813432835820896,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 1.0,
+      "seed": 137,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.3663630187511444,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.6194029850746269
+    },
+    {
+      "achieved_fp_per_image": 1.896,
+      "candidate_floor_endpoint_fp_per_image": 99.64933333333333,
+      "candidate_floor_endpoint_sensitivity": 0.9813432835820896,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 2.0,
+      "seed": 137,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.17974644899368286,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.7164179104477612
+    },
+    {
+      "achieved_fp_per_image": 0.116,
+      "candidate_floor_endpoint_fp_per_image": 99.644,
+      "candidate_floor_endpoint_sensitivity": 0.9664179104477612,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 0.125,
+      "seed": 271,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.8054792284965515,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.27238805970149255
+    },
+    {
+      "achieved_fp_per_image": 0.24933333333333332,
+      "candidate_floor_endpoint_fp_per_image": 99.644,
+      "candidate_floor_endpoint_sensitivity": 0.9664179104477612,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 0.25,
+      "seed": 271,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.6087976098060608,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.40298507462686567
+    },
+    {
+      "achieved_fp_per_image": 0.4666666666666667,
+      "candidate_floor_endpoint_fp_per_image": 99.644,
+      "candidate_floor_endpoint_sensitivity": 0.9664179104477612,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 0.5,
+      "seed": 271,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.344112753868103,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.5186567164179104
+    },
+    {
+      "achieved_fp_per_image": 0.9986666666666667,
+      "candidate_floor_endpoint_fp_per_image": 99.644,
+      "candidate_floor_endpoint_sensitivity": 0.9664179104477612,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 1.0,
+      "seed": 271,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.08985311537981033,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.6156716417910447
+    },
+    {
+      "achieved_fp_per_image": 1.8106666666666666,
+      "candidate_floor_endpoint_fp_per_image": 99.644,
+      "candidate_floor_endpoint_sensitivity": 0.9664179104477612,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 2.0,
+      "seed": 271,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.02444636821746826,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.7089552238805971
+    },
+    {
+      "achieved_fp_per_image": 0.11733333333333333,
+      "candidate_floor_endpoint_fp_per_image": 82.264,
+      "candidate_floor_endpoint_sensitivity": 0.9776119402985075,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 0.125,
+      "seed": 314,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.8272706270217896,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.26492537313432835
+    },
+    {
+      "achieved_fp_per_image": 0.24533333333333332,
+      "candidate_floor_endpoint_fp_per_image": 82.264,
+      "candidate_floor_endpoint_sensitivity": 0.9776119402985075,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 0.25,
+      "seed": 314,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.6364943385124207,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.34328358208955223
+    },
+    {
+      "achieved_fp_per_image": 0.49466666666666664,
+      "candidate_floor_endpoint_fp_per_image": 82.264,
+      "candidate_floor_endpoint_sensitivity": 0.9776119402985075,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 0.5,
+      "seed": 314,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.25469428300857544,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.458955223880597
+    },
+    {
+      "achieved_fp_per_image": 0.9933333333333333,
+      "candidate_floor_endpoint_fp_per_image": 82.264,
+      "candidate_floor_endpoint_sensitivity": 0.9776119402985075,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 1.0,
+      "seed": 314,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.04716186970472336,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.5708955223880597
+    },
+    {
+      "achieved_fp_per_image": 1.9493333333333334,
+      "candidate_floor_endpoint_fp_per_image": 82.264,
+      "candidate_floor_endpoint_sensitivity": 0.9776119402985075,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "fp_per_image_budget": 2.0,
+      "seed": 314,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.007591942325234413,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.6716417910447762
+    },
+    {
+      "achieved_fp_per_image": 0.12266666666666666,
+      "candidate_floor_endpoint_fp_per_image": 8.449333333333334,
+      "candidate_floor_endpoint_sensitivity": 0.8208955223880597,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 0.125,
+      "seed": 17,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.14206071197986603,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.19776119402985073
+    },
+    {
+      "achieved_fp_per_image": 0.244,
+      "candidate_floor_endpoint_fp_per_image": 8.449333333333334,
+      "candidate_floor_endpoint_sensitivity": 0.8208955223880597,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 0.25,
+      "seed": 17,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.04273446649312973,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.26492537313432835
+    },
+    {
+      "achieved_fp_per_image": 0.5,
+      "candidate_floor_endpoint_fp_per_image": 8.449333333333334,
+      "candidate_floor_endpoint_sensitivity": 0.8208955223880597,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 0.5,
+      "seed": 17,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.008673361502587795,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.3805970149253731
+    },
+    {
+      "achieved_fp_per_image": 0.9866666666666667,
+      "candidate_floor_endpoint_fp_per_image": 8.449333333333334,
+      "candidate_floor_endpoint_sensitivity": 0.8208955223880597,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 1.0,
+      "seed": 17,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.0015137799782678485,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.5223880597014925
+    },
+    {
+      "achieved_fp_per_image": 1.9293333333333333,
+      "candidate_floor_endpoint_fp_per_image": 8.449333333333334,
+      "candidate_floor_endpoint_sensitivity": 0.8208955223880597,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 2.0,
+      "seed": 17,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.0003062562318518758,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.6194029850746269
+    },
+    {
+      "achieved_fp_per_image": 0.116,
+      "candidate_floor_endpoint_fp_per_image": 7.034666666666666,
+      "candidate_floor_endpoint_sensitivity": 0.832089552238806,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 0.125,
+      "seed": 42,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.12648166716098785,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.1865671641791045
+    },
+    {
+      "achieved_fp_per_image": 0.24933333333333332,
+      "candidate_floor_endpoint_fp_per_image": 7.034666666666666,
+      "candidate_floor_endpoint_sensitivity": 0.832089552238806,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 0.25,
+      "seed": 42,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.02906835451722145,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.2947761194029851
+    },
+    {
+      "achieved_fp_per_image": 0.48,
+      "candidate_floor_endpoint_fp_per_image": 7.034666666666666,
+      "candidate_floor_endpoint_sensitivity": 0.832089552238806,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 0.5,
+      "seed": 42,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.004917047917842865,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.39552238805970147
+    },
+    {
+      "achieved_fp_per_image": 0.9973333333333333,
+      "candidate_floor_endpoint_fp_per_image": 7.034666666666666,
+      "candidate_floor_endpoint_sensitivity": 0.832089552238806,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 1.0,
+      "seed": 42,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.0007233549258671701,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.48880597014925375
+    },
+    {
+      "achieved_fp_per_image": 1.9586666666666666,
+      "candidate_floor_endpoint_fp_per_image": 7.034666666666666,
+      "candidate_floor_endpoint_sensitivity": 0.832089552238806,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 2.0,
+      "seed": 42,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.00013917242176830769,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.6194029850746269
+    },
+    {
+      "achieved_fp_per_image": 0.124,
+      "candidate_floor_endpoint_fp_per_image": 1.9906666666666666,
+      "candidate_floor_endpoint_sensitivity": 0.5634328358208955,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 0.125,
+      "seed": 137,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.13924285769462585,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.16044776119402984
+    },
+    {
+      "achieved_fp_per_image": 0.24533333333333332,
+      "candidate_floor_endpoint_fp_per_image": 1.9906666666666666,
+      "candidate_floor_endpoint_sensitivity": 0.5634328358208955,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 0.25,
+      "seed": 137,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.007984586991369724,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.2873134328358209
+    },
+    {
+      "achieved_fp_per_image": 0.49466666666666664,
+      "candidate_floor_endpoint_fp_per_image": 1.9906666666666666,
+      "candidate_floor_endpoint_sensitivity": 0.5634328358208955,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 0.5,
+      "seed": 137,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.0003832346119452268,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.3880597014925373
+    },
+    {
+      "achieved_fp_per_image": 0.9413333333333334,
+      "candidate_floor_endpoint_fp_per_image": 1.9906666666666666,
+      "candidate_floor_endpoint_sensitivity": 0.5634328358208955,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 1.0,
+      "seed": 137,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 5.390807200456038e-05,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.503731343283582
+    },
+    {
+      "achieved_fp_per_image": 1.8466666666666667,
+      "candidate_floor_endpoint_fp_per_image": 1.9906666666666666,
+      "candidate_floor_endpoint_sensitivity": 0.5634328358208955,
+      "candidate_floor_limited": true,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 2.0,
+      "seed": 137,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 1.1652015018626116e-05,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.5634328358208955
+    },
+    {
+      "achieved_fp_per_image": 0.12133333333333333,
+      "candidate_floor_endpoint_fp_per_image": 21.129333333333335,
+      "candidate_floor_endpoint_sensitivity": 0.8917910447761194,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 0.125,
+      "seed": 271,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.009812114760279655,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.16044776119402984
+    },
+    {
+      "achieved_fp_per_image": 0.24133333333333334,
+      "candidate_floor_endpoint_fp_per_image": 21.129333333333335,
+      "candidate_floor_endpoint_sensitivity": 0.8917910447761194,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 0.25,
+      "seed": 271,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.005392459221184254,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.21641791044776118
+    },
+    {
+      "achieved_fp_per_image": 0.484,
+      "candidate_floor_endpoint_fp_per_image": 21.129333333333335,
+      "candidate_floor_endpoint_sensitivity": 0.8917910447761194,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 0.5,
+      "seed": 271,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.0025850869715213776,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.373134328358209
+    },
+    {
+      "achieved_fp_per_image": 0.9706666666666667,
+      "candidate_floor_endpoint_fp_per_image": 21.129333333333335,
+      "candidate_floor_endpoint_sensitivity": 0.8917910447761194,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 1.0,
+      "seed": 271,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.0011581276776269078,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.5335820895522388
+    },
+    {
+      "achieved_fp_per_image": 1.9146666666666667,
+      "candidate_floor_endpoint_fp_per_image": 21.129333333333335,
+      "candidate_floor_endpoint_sensitivity": 0.8917910447761194,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 2.0,
+      "seed": 271,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.0004731080261990428,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.6455223880597015
+    },
+    {
+      "achieved_fp_per_image": 0.124,
+      "candidate_floor_endpoint_fp_per_image": 11.428,
+      "candidate_floor_endpoint_sensitivity": 0.8208955223880597,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 0.125,
+      "seed": 314,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.08377154916524887,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.19402985074626866
+    },
+    {
+      "achieved_fp_per_image": 0.24933333333333332,
+      "candidate_floor_endpoint_fp_per_image": 11.428,
+      "candidate_floor_endpoint_sensitivity": 0.8208955223880597,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 0.25,
+      "seed": 314,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.024740228429436684,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.26865671641791045
+    },
+    {
+      "achieved_fp_per_image": 0.49733333333333335,
+      "candidate_floor_endpoint_fp_per_image": 11.428,
+      "candidate_floor_endpoint_sensitivity": 0.8208955223880597,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 0.5,
+      "seed": 314,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.004449078813195229,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.373134328358209
+    },
+    {
+      "achieved_fp_per_image": 0.968,
+      "candidate_floor_endpoint_fp_per_image": 11.428,
+      "candidate_floor_endpoint_sensitivity": 0.8208955223880597,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 1.0,
+      "seed": 314,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.001156668527983129,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.48880597014925375
+    },
+    {
+      "achieved_fp_per_image": 1.9893333333333334,
+      "candidate_floor_endpoint_fp_per_image": 11.428,
+      "candidate_floor_endpoint_sensitivity": 0.8208955223880597,
+      "candidate_floor_limited": false,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "fp_per_image_budget": 2.0,
+      "seed": 314,
+      "selected_at_candidate_floor_boundary": false,
+      "selected_threshold": 0.0002666062209755182,
+      "selected_threshold_kind": "emitted_score",
+      "sensitivity": 0.5970149253731343
+    }
+  ],
+  "run_reachability": [
+    {
+      "budgets": [
+        {
+          "achieved_fp_per_image": 0.124,
+          "fp_per_image_budget": 0.125,
+          "sensitivity": 0.27611940298507465,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.24133333333333334,
+          "fp_per_image_budget": 0.25,
+          "sensitivity": 0.3358208955223881,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.4866666666666667,
+          "fp_per_image_budget": 0.5,
+          "sensitivity": 0.44776119402985076,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.9706666666666667,
+          "fp_per_image_budget": 1.0,
+          "sensitivity": 0.585820895522388,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 1.9786666666666666,
+          "fp_per_image_budget": 2.0,
+          "sensitivity": 0.6828358208955224,
+          "status": "observed_within_reachable_frontier"
+        }
+      ],
+      "candidate_floor_endpoint_sensitivity": 0.9701492537313433,
+      "detector": "faster_rcnn",
+      "maximum_reachable_fp_per_image": 99.65333333333334,
+      "seed": 17
+    },
+    {
+      "budgets": [
+        {
+          "achieved_fp_per_image": 0.12133333333333333,
+          "fp_per_image_budget": 0.125,
+          "sensitivity": 0.291044776119403,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.244,
+          "fp_per_image_budget": 0.25,
+          "sensitivity": 0.373134328358209,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.4786666666666667,
+          "fp_per_image_budget": 0.5,
+          "sensitivity": 0.5074626865671642,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.936,
+          "fp_per_image_budget": 1.0,
+          "sensitivity": 0.6082089552238806,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 1.9853333333333334,
+          "fp_per_image_budget": 2.0,
+          "sensitivity": 0.7089552238805971,
+          "status": "observed_within_reachable_frontier"
+        }
+      ],
+      "candidate_floor_endpoint_sensitivity": 0.9701492537313433,
+      "detector": "faster_rcnn",
+      "maximum_reachable_fp_per_image": 96.97466666666666,
+      "seed": 42
+    },
+    {
+      "budgets": [
+        {
+          "achieved_fp_per_image": 0.116,
+          "fp_per_image_budget": 0.125,
+          "sensitivity": 0.2835820895522388,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.23866666666666667,
+          "fp_per_image_budget": 0.25,
+          "sensitivity": 0.376865671641791,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.4866666666666667,
+          "fp_per_image_budget": 0.5,
+          "sensitivity": 0.4962686567164179,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.9866666666666667,
+          "fp_per_image_budget": 1.0,
+          "sensitivity": 0.6194029850746269,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 1.896,
+          "fp_per_image_budget": 2.0,
+          "sensitivity": 0.7164179104477612,
+          "status": "observed_within_reachable_frontier"
+        }
+      ],
+      "candidate_floor_endpoint_sensitivity": 0.9813432835820896,
+      "detector": "faster_rcnn",
+      "maximum_reachable_fp_per_image": 99.64933333333333,
+      "seed": 137
+    },
+    {
+      "budgets": [
+        {
+          "achieved_fp_per_image": 0.116,
+          "fp_per_image_budget": 0.125,
+          "sensitivity": 0.27238805970149255,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.24933333333333332,
+          "fp_per_image_budget": 0.25,
+          "sensitivity": 0.40298507462686567,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.4666666666666667,
+          "fp_per_image_budget": 0.5,
+          "sensitivity": 0.5186567164179104,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.9986666666666667,
+          "fp_per_image_budget": 1.0,
+          "sensitivity": 0.6156716417910447,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 1.8106666666666666,
+          "fp_per_image_budget": 2.0,
+          "sensitivity": 0.7089552238805971,
+          "status": "observed_within_reachable_frontier"
+        }
+      ],
+      "candidate_floor_endpoint_sensitivity": 0.9664179104477612,
+      "detector": "faster_rcnn",
+      "maximum_reachable_fp_per_image": 99.644,
+      "seed": 271
+    },
+    {
+      "budgets": [
+        {
+          "achieved_fp_per_image": 0.11733333333333333,
+          "fp_per_image_budget": 0.125,
+          "sensitivity": 0.26492537313432835,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.24533333333333332,
+          "fp_per_image_budget": 0.25,
+          "sensitivity": 0.34328358208955223,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.49466666666666664,
+          "fp_per_image_budget": 0.5,
+          "sensitivity": 0.458955223880597,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.9933333333333333,
+          "fp_per_image_budget": 1.0,
+          "sensitivity": 0.5708955223880597,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 1.9493333333333334,
+          "fp_per_image_budget": 2.0,
+          "sensitivity": 0.6716417910447762,
+          "status": "observed_within_reachable_frontier"
+        }
+      ],
+      "candidate_floor_endpoint_sensitivity": 0.9776119402985075,
+      "detector": "faster_rcnn",
+      "maximum_reachable_fp_per_image": 82.264,
+      "seed": 314
+    },
+    {
+      "budgets": [
+        {
+          "achieved_fp_per_image": 0.12266666666666666,
+          "fp_per_image_budget": 0.125,
+          "sensitivity": 0.19776119402985073,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.244,
+          "fp_per_image_budget": 0.25,
+          "sensitivity": 0.26492537313432835,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.5,
+          "fp_per_image_budget": 0.5,
+          "sensitivity": 0.3805970149253731,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.9866666666666667,
+          "fp_per_image_budget": 1.0,
+          "sensitivity": 0.5223880597014925,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 1.9293333333333333,
+          "fp_per_image_budget": 2.0,
+          "sensitivity": 0.6194029850746269,
+          "status": "observed_within_reachable_frontier"
+        }
+      ],
+      "candidate_floor_endpoint_sensitivity": 0.8208955223880597,
+      "detector": "yolo11s",
+      "maximum_reachable_fp_per_image": 8.449333333333334,
+      "seed": 17
+    },
+    {
+      "budgets": [
+        {
+          "achieved_fp_per_image": 0.116,
+          "fp_per_image_budget": 0.125,
+          "sensitivity": 0.1865671641791045,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.24933333333333332,
+          "fp_per_image_budget": 0.25,
+          "sensitivity": 0.2947761194029851,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.48,
+          "fp_per_image_budget": 0.5,
+          "sensitivity": 0.39552238805970147,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.9973333333333333,
+          "fp_per_image_budget": 1.0,
+          "sensitivity": 0.48880597014925375,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 1.9586666666666666,
+          "fp_per_image_budget": 2.0,
+          "sensitivity": 0.6194029850746269,
+          "status": "observed_within_reachable_frontier"
+        }
+      ],
+      "candidate_floor_endpoint_sensitivity": 0.832089552238806,
+      "detector": "yolo11s",
+      "maximum_reachable_fp_per_image": 7.034666666666666,
+      "seed": 42
+    },
+    {
+      "budgets": [
+        {
+          "achieved_fp_per_image": 0.124,
+          "fp_per_image_budget": 0.125,
+          "sensitivity": 0.16044776119402984,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.24533333333333332,
+          "fp_per_image_budget": 0.25,
+          "sensitivity": 0.2873134328358209,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.49466666666666664,
+          "fp_per_image_budget": 0.5,
+          "sensitivity": 0.3880597014925373,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.9413333333333334,
+          "fp_per_image_budget": 1.0,
+          "sensitivity": 0.503731343283582,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 1.8466666666666667,
+          "fp_per_image_budget": 2.0,
+          "sensitivity": 0.5634328358208955,
+          "status": "floor_limited_lower_bound"
+        }
+      ],
+      "candidate_floor_endpoint_sensitivity": 0.5634328358208955,
+      "detector": "yolo11s",
+      "maximum_reachable_fp_per_image": 1.9906666666666666,
+      "seed": 137
+    },
+    {
+      "budgets": [
+        {
+          "achieved_fp_per_image": 0.12133333333333333,
+          "fp_per_image_budget": 0.125,
+          "sensitivity": 0.16044776119402984,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.24133333333333334,
+          "fp_per_image_budget": 0.25,
+          "sensitivity": 0.21641791044776118,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.484,
+          "fp_per_image_budget": 0.5,
+          "sensitivity": 0.373134328358209,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.9706666666666667,
+          "fp_per_image_budget": 1.0,
+          "sensitivity": 0.5335820895522388,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 1.9146666666666667,
+          "fp_per_image_budget": 2.0,
+          "sensitivity": 0.6455223880597015,
+          "status": "observed_within_reachable_frontier"
+        }
+      ],
+      "candidate_floor_endpoint_sensitivity": 0.8917910447761194,
+      "detector": "yolo11s",
+      "maximum_reachable_fp_per_image": 21.129333333333335,
+      "seed": 271
+    },
+    {
+      "budgets": [
+        {
+          "achieved_fp_per_image": 0.124,
+          "fp_per_image_budget": 0.125,
+          "sensitivity": 0.19402985074626866,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.24933333333333332,
+          "fp_per_image_budget": 0.25,
+          "sensitivity": 0.26865671641791045,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.49733333333333335,
+          "fp_per_image_budget": 0.5,
+          "sensitivity": 0.373134328358209,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 0.968,
+          "fp_per_image_budget": 1.0,
+          "sensitivity": 0.48880597014925375,
+          "status": "observed_within_reachable_frontier"
+        },
+        {
+          "achieved_fp_per_image": 1.9893333333333334,
+          "fp_per_image_budget": 2.0,
+          "sensitivity": 0.5970149253731343,
+          "status": "observed_within_reachable_frontier"
+        }
+      ],
+      "candidate_floor_endpoint_sensitivity": 0.8208955223880597,
+      "detector": "yolo11s",
+      "maximum_reachable_fp_per_image": 11.428,
+      "seed": 314
+    }
+  ],
+  "protocol": {
+    "aggregation": "arithmetic mean and sample standard deviation across five runs",
+    "budget_selection": "within each run, maximum observed exact-score sensitivity at or below the budget; no interpolation; ties use fewer FP/image then higher threshold",
+    "candidate_score_floor": 1e-05,
+    "class_names": {
+      "1": "Lung Opacity"
+    },
+    "fp_per_image_budgets": [
+      0.125,
+      0.25,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "images_annotations_predictions_nms_unchanged": true,
+    "lower_endpoint": "configured frozen candidate-score floor",
+    "matching": "stable descending score, same configured class, highest-IoU unmatched target, no target reuse",
+    "matching_iou": 0.5,
+    "max_detections_per_image": 100,
+    "nms_iou": 0.5,
+    "performs_checkpoint_loading": false,
+    "performs_model_inference": false,
+    "performs_training": false,
+    "score_comparison": "greater_than_or_equal",
+    "seeds": [
+      17,
+      42,
+      137,
+      271,
+      314
+    ],
+    "threshold_selection_for_deployment": false,
+    "thresholds": "unique emitted confidence scores within each frozen bundle, evaluated in strictly descending order",
+    "upper_endpoint": "next representable float above each run's maximum emitted score"
+  },
+  "run_score_boundaries": [
+    {
+      "candidate_floor_endpoint_fp_per_image": 99.65333333333334,
+      "candidate_floor_endpoint_sensitivity": 0.9701492537313433,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "evaluated_predictions_after_image_cap": 75000,
+      "images": 750,
+      "maximum_emitted_score": 0.9349318742752075,
+      "minimum_emitted_score": 1.4285516954259947e-05,
+      "monotonic_fp_per_image": true,
+      "monotonic_sensitivity": true,
+      "raw_emitted_predictions": 75000,
+      "seed": 17,
+      "targets": 268,
+      "threshold_rows": 6407,
+      "unique_evaluated_scores": 6405,
+      "upper_empty_sentinel": 0.9349318742752076
+    },
+    {
+      "candidate_floor_endpoint_fp_per_image": 96.97466666666666,
+      "candidate_floor_endpoint_sensitivity": 0.9701492537313433,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "evaluated_predictions_after_image_cap": 72991,
+      "images": 750,
+      "maximum_emitted_score": 0.9713473320007324,
+      "minimum_emitted_score": 1.0011975064116996e-05,
+      "monotonic_fp_per_image": true,
+      "monotonic_sensitivity": true,
+      "raw_emitted_predictions": 72991,
+      "seed": 42,
+      "targets": 268,
+      "threshold_rows": 4808,
+      "unique_evaluated_scores": 4806,
+      "upper_empty_sentinel": 0.9713473320007325
+    },
+    {
+      "candidate_floor_endpoint_fp_per_image": 99.64933333333333,
+      "candidate_floor_endpoint_sensitivity": 0.9813432835820896,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "evaluated_predictions_after_image_cap": 75000,
+      "images": 750,
+      "maximum_emitted_score": 0.8134608268737793,
+      "minimum_emitted_score": 4.182262273388915e-05,
+      "monotonic_fp_per_image": true,
+      "monotonic_sensitivity": true,
+      "raw_emitted_predictions": 75000,
+      "seed": 137,
+      "targets": 268,
+      "threshold_rows": 6651,
+      "unique_evaluated_scores": 6649,
+      "upper_empty_sentinel": 0.8134608268737794
+    },
+    {
+      "candidate_floor_endpoint_fp_per_image": 99.644,
+      "candidate_floor_endpoint_sensitivity": 0.9664179104477612,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "evaluated_predictions_after_image_cap": 74992,
+      "images": 750,
+      "maximum_emitted_score": 0.9698140025138855,
+      "minimum_emitted_score": 1.0090498108183965e-05,
+      "monotonic_fp_per_image": true,
+      "monotonic_sensitivity": true,
+      "raw_emitted_predictions": 74992,
+      "seed": 271,
+      "targets": 268,
+      "threshold_rows": 4497,
+      "unique_evaluated_scores": 4495,
+      "upper_empty_sentinel": 0.9698140025138856
+    },
+    {
+      "candidate_floor_endpoint_fp_per_image": 82.264,
+      "candidate_floor_endpoint_sensitivity": 0.9776119402985075,
+      "candidate_score_floor": 1e-05,
+      "detector": "faster_rcnn",
+      "evaluated_predictions_after_image_cap": 61960,
+      "images": 750,
+      "maximum_emitted_score": 0.9749884009361267,
+      "minimum_emitted_score": 1.0011975064116996e-05,
+      "monotonic_fp_per_image": true,
+      "monotonic_sensitivity": true,
+      "raw_emitted_predictions": 61960,
+      "seed": 314,
+      "targets": 268,
+      "threshold_rows": 3853,
+      "unique_evaluated_scores": 3851,
+      "upper_empty_sentinel": 0.9749884009361268
+    },
+    {
+      "candidate_floor_endpoint_fp_per_image": 8.449333333333334,
+      "candidate_floor_endpoint_sensitivity": 0.8208955223880597,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "evaluated_predictions_after_image_cap": 6557,
+      "images": 750,
+      "maximum_emitted_score": 0.6700419783592224,
+      "minimum_emitted_score": 1.000134307105327e-05,
+      "monotonic_fp_per_image": true,
+      "monotonic_sensitivity": true,
+      "raw_emitted_predictions": 6557,
+      "seed": 17,
+      "targets": 268,
+      "threshold_rows": 6554,
+      "unique_evaluated_scores": 6552,
+      "upper_empty_sentinel": 0.6700419783592225
+    },
+    {
+      "candidate_floor_endpoint_fp_per_image": 7.034666666666666,
+      "candidate_floor_endpoint_sensitivity": 0.832089552238806,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "evaluated_predictions_after_image_cap": 5499,
+      "images": 750,
+      "maximum_emitted_score": 0.532317578792572,
+      "minimum_emitted_score": 1.0001305781770498e-05,
+      "monotonic_fp_per_image": true,
+      "monotonic_sensitivity": true,
+      "raw_emitted_predictions": 5499,
+      "seed": 42,
+      "targets": 268,
+      "threshold_rows": 5495,
+      "unique_evaluated_scores": 5493,
+      "upper_empty_sentinel": 0.5323175787925721
+    },
+    {
+      "candidate_floor_endpoint_fp_per_image": 1.9906666666666666,
+      "candidate_floor_endpoint_sensitivity": 0.5634328358208955,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "evaluated_predictions_after_image_cap": 1644,
+      "images": 750,
+      "maximum_emitted_score": 0.8757928013801575,
+      "minimum_emitted_score": 1.0002717317547649e-05,
+      "monotonic_fp_per_image": true,
+      "monotonic_sensitivity": true,
+      "raw_emitted_predictions": 1644,
+      "seed": 137,
+      "targets": 268,
+      "threshold_rows": 1646,
+      "unique_evaluated_scores": 1644,
+      "upper_empty_sentinel": 0.8757928013801576
+    },
+    {
+      "candidate_floor_endpoint_fp_per_image": 21.129333333333335,
+      "candidate_floor_endpoint_sensitivity": 0.8917910447761194,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "evaluated_predictions_after_image_cap": 16086,
+      "images": 750,
+      "maximum_emitted_score": 0.04127352312207222,
+      "minimum_emitted_score": 1.0000560905609746e-05,
+      "monotonic_fp_per_image": true,
+      "monotonic_sensitivity": true,
+      "raw_emitted_predictions": 16086,
+      "seed": 271,
+      "targets": 268,
+      "threshold_rows": 16049,
+      "unique_evaluated_scores": 16047,
+      "upper_empty_sentinel": 0.04127352312207223
+    },
+    {
+      "candidate_floor_endpoint_fp_per_image": 11.428,
+      "candidate_floor_endpoint_sensitivity": 0.8208955223880597,
+      "candidate_score_floor": 1e-05,
+      "detector": "yolo11s",
+      "evaluated_predictions_after_image_cap": 8791,
+      "images": 750,
+      "maximum_emitted_score": 0.47816890478134155,
+      "minimum_emitted_score": 1.0002124327002093e-05,
+      "monotonic_fp_per_image": true,
+      "monotonic_sensitivity": true,
+      "raw_emitted_predictions": 8791,
+      "seed": 314,
+      "targets": 268,
+      "threshold_rows": 8779,
+      "unique_evaluated_scores": 8777,
+      "upper_empty_sentinel": 0.4781689047813416
+    }
+  ]
+}
