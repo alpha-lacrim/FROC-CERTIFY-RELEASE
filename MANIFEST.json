@@ -46,8 +46,8 @@
     },
     {
       "path": "CITATION.cff",
-      "sha256": "38ad19c785b0025248e58fa600dea0615760e2dd67090760418e4739ada3fdd6",
-      "size_bytes": 668,
+      "sha256": "18bd919d7c7aec6fc8e1b2f5f82a3b536aca5a2bdcdce22f51300e6aed5ac5ec",
+      "size_bytes": 406,
       "category": "distribution",
       "scientific_relevance": "Installation, policy or attribution",
       "verification_scope": "integrity, execution documented separately"
@@ -70,8 +70,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "8aca7526d3a1a05d9c79b4b88fbb4f5986dce4bd4379fef253d4e62e10123ae3",
-      "size_bytes": 4616,
+      "sha256": "3530bb0a66aa0a1baa142f0ceb2c9d475088e8b424eed6775b7818485bb13562",
+      "size_bytes": 5754,
       "category": "distribution",
       "scientific_relevance": "Installation, policy or attribution",
       "verification_scope": "integrity, execution documented separately"
@@ -686,8 +686,8 @@
     },
     {
       "path": "docs/REPRODUCTION_MAP.md",
-      "sha256": "16fcf7e3339f99b0210ed0fa29ffdd32d5d6c7bfb27910acfaceb6562942ca97",
-      "size_bytes": 4568,
+      "sha256": "58fecd17251b55e66155be581f46b072654abe2f8b6ca3c1af191415c7744a71",
+      "size_bytes": 5634,
       "category": "method",
       "scientific_relevance": "Study interpretation and assumptions",
       "verification_scope": "integrity, execution documented separately"

@@ -39,3 +39,17 @@ python -m src.models.train_yolo --config configs/yolo.yaml --mode train
 ```
 
 Replace the estimate with a reviewed local benchmark. Repeat per configuration, retaining validation-selected checkpoints and run logs under the configured output directories. Recreate evaluation bundles using the matching evaluation settings. Keep predictions and trained weights outside version control. The original ten checkpoint hashes identify the archived models. Hardware, kernels and nondeterministic operations can change results on retraining.
+
+## What can be reproduced?
+
+| Task | Public scope | Additional requirements |
+|---|---|---|
+| Synthetic verification | Matching and edit tests | Locked CPU environment |
+| Aggregate verification | Integrity and selected estimates | See CPU checks in the README |
+| Figure reconstruction | Seven aggregate displays | Run `scripts.audit_aggregates --figures ../rebuilt` in the locked environment |
+| Implementation inspection | Methods, protocols and configurations | None for reading |
+| Dataset preparation | Code and protocols | Authorized data and original mapping records |
+| Training | Recipes and scripts | Prepared datasets, initial weights and suitable hardware |
+| Original inference | Checkpoint checksums | Original unpublished weights and authorized images |
+| Case-level statistics | Estimators and sampling logic | Original predictions, reference boxes, clustering and draws |
+| Full experimental reproduction | Partial supporting evidence | All restricted inputs and original software and hardware context. Exact numerical replay is not guaranteed |
